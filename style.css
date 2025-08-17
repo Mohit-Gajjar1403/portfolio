@@ -1,0 +1,367 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html {
+  font-size: 100%;
+}
+body {
+  font-family: "Poppins", sans-serif;
+  line-height: 1.5;
+  overflow-x: hidden;
+}
+h2 i {
+  margin-right: 8px;
+  color: white;
+}
+.header {
+  min-height: 100vh;
+  width: 100%;
+  background: rgba(0,0,0,0.6) url("banner.webp") no-repeat center center/cover;
+  background-blend-mode: darken;
+  color: white;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+h2 {
+  color: #fff;
+  font-family: "Poppins", sans-serif;
+  font-weight: 300;
+  font-size: 18px;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+}
+nav h2 {
+  font-size: 1.5rem;
+  display: flex;
+  align-items: center;
+}
+nav img {
+  width: 150px;
+}
+.nav1 {
+  flex: 1;
+  text-align: right;
+}
+.nav1 ul li {
+  list-style: none;
+  display: inline-block;
+  padding: 8px 12px;
+}
+.nav1 ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 13px;
+}
+.nav1 ul li::after {
+  content: '';
+  width: 0%;
+  height: 2px;
+  background: #f44366;
+  display: block;
+  margin: auto;
+  transition: 0.5s;
+}
+.nav1 ul li:hover::after {
+  width: 100%;
+}
+.menu-icon {
+  font-size: 28px;
+  cursor: pointer;
+  display: none;
+}
+.text {
+  width: 90%;
+  color: #fff;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%,-50%);
+  text-align: center;
+}
+.text h1 {
+  font-size: 40px;
+}
+.text p {
+  margin: 10px 0 40px;
+  font-size: 14px;
+  color: #fff;
+}
+.btn {
+  display: inline-block;
+  text-decoration: none;
+  color: white;
+  border: 1px solid white;
+  padding: 12px 34px;
+  font-size: 13px;
+  background: transparent;
+  cursor: pointer;
+}
+.btn:hover {
+  border: 1px solid #f44366;
+  background: #f44366;
+  transition: 1s;
+}
+
+.footer {
+  padding: 20px 0;
+  text-align: center;
+  background: rgba(0,0,0,0.6);
+}
+.social-icons {
+  margin: 20px 0;
+}
+.social-icons a {
+  color: white;
+  margin: 0 10px;
+  font-size: 24px;
+  transition: 0.3s;
+}
+.social-icons a:hover {
+  color: #f44366;
+}
+.license {
+  margin-top: 15px;
+  font-size: 14px;
+  opacity: 0.7;
+}
+.close-icon {
+  display: none;        
+  font-size: 30px;
+  cursor: pointer;
+  color: white;
+  position: absolute;
+  top: 20px;
+  right: 20px;
+}
+.about-container {
+  width: 80%;
+  max-width: 900px;
+  margin: 100px auto;
+  background: rgba(0,0,0,0.6);
+  padding: 30px;
+  border-radius: 12px;
+  color: white;
+  text-align: left;
+}
+
+.about-container h1 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.about-container p {
+  margin-bottom: 20px;
+  font-size: 16px;
+}
+
+.about-card {
+  background: rgba(255,255,255,0.1);
+  margin-bottom: 20px;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.about-card h2 {
+  margin-bottom: 10px;
+  color: #f44366;
+}
+
+.about-card ul {
+  margin-left: 20px;
+  list-style: disc;
+}
+
+.chess-img {
+  margin-top: 10px;
+  width: 150px;
+  height: auto;             
+  max-height: 80vh;          
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+  cursor: pointer;
+  transition: transform 1s ease-in-out;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  z-index: 1;
+  object-fit: contain;       
+}
+
+.chess-img:hover {
+  transform: scale(2.5);  
+  z-index: 10;
+}
+
+.projects-section {
+  text-align: center;
+  padding: 50px 20px;
+  color: white;
+}
+
+.projects-header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+.projects-header p {
+  font-size: 1rem;
+  margin-bottom: 30px;
+  opacity: 0.85;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  justify-content: center;
+}
+
+.project-card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(8px);
+  border-radius: 12px;
+  padding: 20px;
+  color: #fff;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-5px) scale(1.03);
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.project-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+}
+
+.project-card p {
+  font-size: 0.95rem;
+  margin-bottom: 15px;
+  color: #ddd; 
+}
+
+.project-card a {
+  color: #ffd700;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.project-card a:hover {
+  text-decoration: underline;
+}
+
+/* Contact Section */
+/* ================= CONTACT PAGE ================= */
+
+/* Contact content inside header */
+.contact-content {
+  position: relative;
+  top: 50%;
+  transform: translateY(-50%);
+  text-align: center;
+  color: #fff;
+  max-width: 800px;
+  margin: auto;
+  padding: 20px;
+}
+
+.contact-content h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+  font-weight: 700;
+  text-shadow: 2px 2px 5px rgba(0,0,0,0.6);
+}
+
+.contact-content p {
+  font-size: 1.2rem;
+  margin-bottom: 25px;
+  font-weight: 300;
+  color: #f0f0f0;
+}
+
+/* Email link styling */
+.email-link {
+  display: inline-block;
+  font-size: 1.5rem;
+  font-weight: 600;
+  background: rgba(0,0,0,0.6);
+  padding: 12px 25px;
+  border-radius: 8px;
+  color: #fff;
+  text-decoration: none;
+  transition: all 0.3s ease-in-out;
+  margin-bottom: 30px;
+}
+
+.email-link i {
+  margin-right: 10px;
+}
+
+.email-link:hover {
+  background: #ff6600;
+  color: #fff;
+  transform: scale(1.05);
+}
+
+/* Social icons */
+.contact-icons {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 20px;
+}
+
+.contact-icons a {
+  font-size: 2.5rem;
+  color: #fff;
+  transition: all 0.3s ease;
+}
+
+.contact-icons a:hover {
+  color: #ff6600;
+  transform: scale(1.2);
+}
+
+
+@media (max-width: 800px) {
+  .text h1 {
+    font-size: 1.8rem;
+  }
+  .nav1 {
+    position: absolute;
+    right: -200px;
+    top: 0;
+    background: #f44366;
+    height: 100vh;
+    width: 200px;
+    text-align: left;
+    transition: 0.5s;
+    padding-top: 2rem;
+  }
+  .nav1 ul {
+    display: block;
+  }
+  nav .fa-solid {
+    display: block; /* show bars & x-mark only in mobile */
+  }
+  .menu-icon {
+    display: block;
+  }
+  nav ul {
+    display: none;
+  }
+  .text h1 {
+    font-size: 2.2rem;
+  }
+}

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <section class="header">
+    <nav>
+      <h2><i class="fa-solid fa-laptop-code"></i> INTRODUCTION</h2>
+      <div class="nav1" id="navLinks">
+        <i class="fa-solid fa-xmark close-icon" onclick="toggleMenu()"></i>
+        <ul>
+          <li><a href="index.html">HOME</a></li>
+          <li><a href="about.html">ABOUT</a></li>
+          <li><a href="projects.html">PROJECTS</a></li>
+          <li><a href="contact.html">CONTACT</a></li>
+        </ul>
+      </div>
+      <i class="fa-solid fa-bars menu-icon" onclick="toggleMenu()"></i>
+    </nav>
+
+    <div class="text">
+      <h1>Hello, I'm Mohit</h1>
+      <p>Aspiring Developer | SEM V</p>
+      <a href="contact.html" class="btn">Get in Touch</a>
+    </div>
+  </section>
+
+  <section class="footer">
+    <div class="social-icons">
+      <a href="https://github.com/Mohit-Gajjar1403"><i class="fab fa-github"></i></a>
+      <a href="https://www.linkedin.com/in/mohit-gajjar-651835338?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"><i class="fab fa-linkedin"></i></a>
+      <a href="https://www.instagram.com/mohit_gajjar14?igsh=bmM4Y2xybHUxMzh4"><i class="fab fa-instagram"></i></a>
+      <a href="https://x.com/mohit_gajjar1"><i class="fab fa-twitter"></i></a>
+      <a href="https://www.codechef.com/users/mohit_gajjar14"><i class="fa fa-code"></i></a>
+    </div>
+    <p class="license">© 2025 Mohit Gajjar. All rights reserved.</p>
+  </section>
+
+  <script>
+    function toggleMenu() {
+      const nav = document.getElementById("navLinks");
+      if (nav.style.right === "0px") {
+        nav.style.right = "-200px";
+      } else {
+        nav.style.right = "0px";
+      }
+    }
+  </script>
+</body>
+</html>
